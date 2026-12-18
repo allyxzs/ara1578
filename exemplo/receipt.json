@@ -1,0 +1,34 @@
+{
+ "store": "Mercado Fictício",
+ "referenceDate": "2026-12-18",
+ "items": [
+  {
+   "name": "Coffee 500g",
+   "shelfPrice": 24.9,
+   "checkoutPrice": 27.9,
+   "quantity": 2
+  },
+  {
+   "name": "Rice 5kg",
+   "shelfPrice": 19.9,
+   "checkoutPrice": 19.9,
+   "quantity": 1,
+   "regularPrice": 24.9,
+   "advertisedDiscountPct": 20
+  },
+  {
+   "name": "Olive oil 500ml",
+   "shelfPrice": 39.9,
+   "checkoutPrice": 39.9,
+   "quantity": 1,
+   "regularPrice": 44.9,
+   "advertisedDiscountPct": 30
+  },
+  {
+   "name": "Detergent",
+   "shelfPrice": 12.5,
+   "checkoutPrice": 11.9,
+   "quantity": 3
+  }
+ ]
+}
